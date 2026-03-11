@@ -1,0 +1,37 @@
+# Student Portal - Setup & Run Instructions
+
+This project consists of a Node.js/Express backend and a React frontend.
+
+## Prerequisites
+- Node.js installed (v14 or higher recommended)
+- npm (Node Package Manager)
+
+## Step 1: Start the Backend Server
+The backend handles the API and JWT authentication.
+
+1. Open a new terminal.
+2. Navigate to the backend directory:
+   cd backend
+3. Install the required dependencies (`express`, `cors`, `jsonwebtoken`, `bcryptjs`):
+   npm install
+4. Start the backend server:
+   npm start
+
+The backend will start running on `http://localhost:5000`. Keep this terminal running.
+
+
+## Step 2: Start the Frontend Application
+The frontend is the React user interface.
+
+1. Open a **second, separate** terminal window.
+2. Navigate to the frontend directory:
+   cd frontend
+3. Install the frontend dependencies (`react`, `react-router-dom`, etc.):
+   npm install
+4. Start the React development server:
+   npm start
+
+The React app will automatically open in your browser at `http://localhost:3000`.
+
+---
+**Note:** Since the application uses in-memory data storage, any students you add will be reset if you restart the backend server.
